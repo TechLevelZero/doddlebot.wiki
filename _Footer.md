@@ -1,1 +1,1 @@
-(c) Ben.T.W.Hunter
+© Ben.t.w.Hunter
